@@ -147,7 +147,7 @@ const Index = () => {
 
               <Button asChild className="btn-primary">
                 <a 
-                  href="https://wa.me/5353984024960?text=Olá! Gostaria de conhecer mais sobre a história da Gnutzmann Contabilidade."
+                  href="https://wa.me/5553984024960?text=Olá! Gostaria de conhecer mais sobre a história da Gnutzmann Contabilidade."
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Falar conosco sobre nossa história"
@@ -216,7 +216,7 @@ const Index = () => {
                   </ul>
                   <Button asChild className="w-full mt-6 btn-outline">
                     <a 
-                      href={`https://wa.me/5353984024960?text=Olá! Gostaria de saber mais sobre o serviço de ${service.title.toLowerCase()}.`}
+                      href={`https://wa.me/5553984024960?text=Olá! Gostaria de saber mais sobre o serviço de ${service.title.toLowerCase()}.`}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`Solicitar orçamento para ${service.title}`}
@@ -257,7 +257,7 @@ const Index = () => {
                   </ul>
                   <Button asChild className="btn-outline">
                     <a 
-                      href={`https://wa.me/5353984024960?text=Olá! Gostaria de saber mais sobre o serviço de ${service.title.toLowerCase()}.`}
+                      href={`https://wa.me/5553984024960?text=Olá! Gostaria de saber mais sobre o serviço de ${service.title.toLowerCase()}.`}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`Solicitar orçamento para ${service.title}`}
@@ -285,7 +285,7 @@ const Index = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" variant="secondary" className="bg-background text-foreground hover:bg-background/90">
               <a 
-                href="https://wa.me/5353984024960?text=Olá! Gostaria de agendar uma reunião para conhecer os serviços da Gnutzmann Contabilidade."
+                href="https://wa.me/5553984024960?text=Olá! Gostaria de agendar uma reunião para conhecer os serviços da Gnutzmann Contabilidade."
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Agendar reunião via WhatsApp"

@@ -90,7 +90,7 @@ const MapSection = () => {
                       (53) 3228-9666
                     </a>
                     <a
-                      href="https://wa.me/5353984024960?text=Olá! Gostaria de mais informações sobre os serviços."
+                      href="https://wa.me/5553984024960?text=Olá! Gostaria de mais informações sobre os serviços."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-primary hover:text-primary/80 text-sm font-medium"

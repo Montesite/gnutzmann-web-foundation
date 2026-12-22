@@ -236,7 +236,7 @@ const About = () => {
           </p>
           <Button asChild size="lg" variant="secondary" className="bg-background text-foreground hover:bg-background/90">
             <a 
-              href="https://wa.me/5353984024960?text=Olá! Conheci a história da Gnutzmann e gostaria de conversar sobre os serviços."
+              href="https://wa.me/5553984024960?text=Olá! Conheci a história da Gnutzmann e gostaria de conversar sobre os serviços."
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Entrar em contato via WhatsApp"

@@ -39,7 +39,7 @@ const Hero = () => {
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <Button asChild size="lg" className="btn-primary">
-                <a href="https://wa.me/5353984024960?text=Olá! Gostaria de conhecer os serviços da Gnutzmann Contabilidade." target="_blank" rel="noopener noreferrer" aria-label="Falar conosco via WhatsApp">
+                <a href="https://wa.me/5553984024960?text=Olá! Gostaria de conhecer os serviços da Gnutzmann Contabilidade." target="_blank" rel="noopener noreferrer" aria-label="Falar conosco via WhatsApp">
                   Fale Conosco
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>

@@ -122,7 +122,7 @@ const Footer = () => {
 
             <div className="mt-4">
               <a
-                href="https://wa.me/5353984024960?text=Olá! Entrei em contato através do site da Gnutzmann Contabilidade."
+                href="https://wa.me/5553984024960?text=Olá! Entrei em contato através do site da Gnutzmann Contabilidade."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-4 py-2 bg-primary text-primary-foreground rounded-lg text-sm font-medium hover:bg-primary/90 transition-colors"

@@ -112,7 +112,7 @@ const Header = () => {
           <div className="hidden md:flex items-center space-x-4">
             <Button asChild className="btn-primary">
               <a 
-                href="https://wa.me/5353984024960?text=Olá! Gostaria de agendar uma consulta na Gnutzmann Contabilidade."
+                href="https://wa.me/5553984024960?text=Olá! Gostaria de agendar uma consulta na Gnutzmann Contabilidade."
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Agendar consulta via WhatsApp"
@@ -156,7 +156,7 @@ const Header = () => {
               <div className="px-3 py-2">
                 <Button asChild className="w-full btn-primary">
                   <a 
-                    href="https://wa.me/5353984024960?text=Olá! Gostaria de agendar uma consulta na Gnutzmann Contabilidade."
+                    href="https://wa.me/5553984024960?text=Olá! Gostaria de agendar uma consulta na Gnutzmann Contabilidade."
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsOpen(false)}
