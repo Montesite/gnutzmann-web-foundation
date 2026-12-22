@@ -68,7 +68,7 @@ const Contact = () => {
     {
       icon: <Phone className="h-6 w-6 text-primary" />,
       title: "Telefone",
-      content: "(11) 99999-9999",
+      content: "(53) 98402-4960",
       description: "Segunda a sexta, 9h às 18h"
     },
     {

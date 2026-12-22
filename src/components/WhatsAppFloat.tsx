@@ -2,7 +2,7 @@
 import { MessageCircle } from 'lucide-react';
 
 const WhatsAppFloat = () => {
-  const phoneNumber = "5353984024960"; // Número da empresa
+  const phoneNumber = "5553984024960"; // Número da empresa
   const message = "Olá! Gostaria de mais informações sobre os serviços da Gnutzmann Contabilidade.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
